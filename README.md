@@ -31,6 +31,7 @@ Automated regression checks cover ranking, filters and search behaviour. Browser
 | 26 Dec 2026 | Medical elective and clinical rotation discovery; flexible multi-select filters and clear-selection controls. |
 | 27 Dec 2026 | Public portfolio launched; application source remains private. |
 | 27 Dec 2026 | Competition and hackathon discovery expanded with 19 event types, eight dedicated source indexes, registration/submission deadline extraction, prize filtering and regression checks. |
+| 27 Dec 2026 | Live competition-search quality refined to prefer registration and submission signals and reduce recap, explainer and unrelated job results. |
 
 ## Repository scope
 
