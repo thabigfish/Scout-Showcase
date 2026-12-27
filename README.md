@@ -2,7 +2,7 @@
 
 **Helping people discover opportunities that fit their goals, whatever their background or qualifications.**
 
-[Explore the live website](https://scout-opportunities-rh27.hoverufaropeace.chatgpt.site) · [Creator's GitHub profile](https://github.com/thabigfish)
+[Explore the live website](https://scout-opportunities-rh27.hoverufaropeace.chatgpt.site) · [Scout Lite for slow connections](https://scout-opportunities-rh27.hoverufaropeace.chatgpt.site/lite/) · [Creator's GitHub profile](https://github.com/thabigfish)
 
 ## The problem
 
@@ -14,6 +14,7 @@ Finding relevant opportunities often requires searching dozens of university, go
 - Discover student competitions, mathematics olympiads, coding and data science competitions, hackathons, datathons, finance and business case challenges, innovation and research contests. Search dedicated contest platforms and distinguish prizes from ordinary paid work.
 - Find sports trials, athlete development, coaching, vocational training, trades, welding, household and garden work, general employment, creative arts, modelling, fashion and pageants. Education options include non-degree and vocational routes.
 - Screen every listing for warning signs such as recruitment fees, suspicious payment requests and premature requests for credentials. The standalone scam checker processes pasted text locally; no result guarantees legitimacy.
+- Open original opportunity listings and specific public social posts directly, including Instagram, Facebook, TikTok and indexed public WhatsApp channels where available. Scout Lite is a text-first option with reduced downloads and progressive search.
 - Explore multiple locations, funding options and opportunity types together. Use programme and field of interest as optional preferences, with keyword and additional-context search.
 - Refine by education level, year of study, age range, gender eligibility and custom deadlines. Include closed rounds to plan for a future application cycle.
 - Review ranked opportunity cards, official source links and explanations of fit. Save leads and track application progress locally.
@@ -35,6 +36,7 @@ Automated regression checks cover ranking, filters and search behaviour. Browser
 | 27 Dec 2026 | Competition and hackathon discovery expanded with 19 event types, eight dedicated source indexes, registration/submission deadline extraction, prize filtering and regression checks. |
 | 27 Dec 2026 | Live competition-search quality refined to prefer registration and submission signals and reduce recap, explainer and unrelated job results. |
 | 27 Dec 2026 | Expanded into four dedicated sports, vocational, household/service and creative/fashion pathways; added 16 specialist source indexes, non-degree education choices and per-listing safety screening with a standalone local scam checker. |
+| 28 Dec 2026 | Low-bandwidth release: Scout Lite, direct social and application links, compressed/cacheable assets, bounded city autocomplete and incremental results. Local initial compressed transfer fell from 177.4 KB to 108.4 KB (full) and 10.8 KB (Lite); actual load times depend on network conditions. |
 
 ## Repository scope
 
