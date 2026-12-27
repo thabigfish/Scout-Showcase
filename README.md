@@ -37,6 +37,7 @@ Automated regression checks cover ranking, filters and search behaviour. Browser
 | 27 Dec 2026 | Live competition-search quality refined to prefer registration and submission signals and reduce recap, explainer and unrelated job results. |
 | 27 Dec 2026 | Expanded into four dedicated sports, vocational, household/service and creative/fashion pathways; added 16 specialist source indexes, non-degree education choices and per-listing safety screening with a standalone local scam checker. |
 | 28 Dec 2026 | Low-bandwidth release: Scout Lite, direct social and application links, compressed/cacheable assets, bounded city autocomplete and incremental results. Local initial compressed transfer fell from 177.4 KB to 108.4 KB (full) and 10.8 KB (Lite); actual load times depend on network conditions. |
+| 28 Dec 2026 | Mobile filter compatibility improved after user feedback: direct touch handlers, browser-independent multi-select panel, keyboard-aware sizing, focus restoration and clear/cancel controls. Added automated regression coverage for six simulated viewport configurations, including missing native dialog support. Scout Lite remains unchanged. |
 
 ## Repository scope
 
