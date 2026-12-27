@@ -11,6 +11,7 @@ Finding relevant opportunities often requires searching dozens of university, go
 ## What Scout offers
 
 - Search scholarships, bursaries, internships, graduate traineeships, apprenticeships, jobs, medical electives, clinical rotations, research opportunities and summer programmes.
+- Discover student competitions, mathematics olympiads, coding and data science competitions, hackathons, datathons, finance and business case challenges, innovation and research contests. Search dedicated contest platforms and distinguish prizes from ordinary paid work.
 - Explore multiple locations, funding options and opportunity types together. Use programme and field of interest as optional preferences, with keyword and additional-context search.
 - Refine by study level, year of study, age range, gender eligibility and custom deadlines. Include closed rounds to plan for a future application cycle.
 - Review ranked opportunity cards, official source links and explanations of fit. Save leads and track application progress locally.
@@ -29,6 +30,7 @@ Automated regression checks cover ranking, filters and search behaviour. Browser
 | 27 Dec 2026 | Responsive filter redesign; optional academic preferences; context-sensitive ranking and local personalisation; improved results navigation. |
 | 26 Dec 2026 | Medical elective and clinical rotation discovery; flexible multi-select filters and clear-selection controls. |
 | 27 Dec 2026 | Public portfolio launched; application source remains private. |
+| 27 Dec 2026 | Competition and hackathon discovery expanded with 19 event types, eight dedicated source indexes, registration/submission deadline extraction, prize filtering and regression checks. |
 
 ## Repository scope
 
