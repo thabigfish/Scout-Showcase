@@ -50,3 +50,8 @@ Scout now includes [Scout Basic](https://scout-opportunities-rh27.hoverufaropeac
 
 
 **Verification:** All three real browser-engine jobs (Chromium, Firefox and WebKit) passed at 320, 375, 390, 768 and 1440 CSS pixels, including a native form search with JavaScript disabled. The full regression suite also passed; the tested changes were merged into the private main branch. The automated suite runs on subsequent pull requests and main-branch updates. These engine tests are not a guarantee for every physical device or historical browser version.
+
+
+## Filter recall — 28 Dec 2026
+
+Scout v28 improves the chance of discovering opportunities that could genuinely fit. Age ranges intersect inclusively (18–24 and 23–34 overlap at 23–24), programme months match overlapping calendar windows, and application rounds with multiple deadlines are retained. Unknown deadlines remain visible by default, with an optional confirmed-only setting. Study-year alternatives, funding, education level, location and access are handled conservatively; public search queries are broader and confirmed fit is ranked ahead of unknown information. The existing Python-built interface, saved lists and tracker remain. Local regression checks passed, and the compressed initial Lite payload remains about 11.7 KB. Confirm eligibility and deadlines on the source website; Scout cannot guarantee exhaustive coverage.
