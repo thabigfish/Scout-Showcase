@@ -42,3 +42,8 @@ Automated regression checks cover ranking, filters and search behaviour. Browser
 ## Repository scope
 
 This repository is a public product showcase and development journal, not the application source. Implementation, credentials, private research notes and private user data are excluded. Future application updates will be reflected here with public-safe release notes.
+
+
+## Browser compatibility — 28 Dec 2026
+
+Scout now includes [Scout Basic](https://scout-opportunities-rh27.hoverufaropeace.chatgpt.site/basic/), a server-rendered search that works without JavaScript and uses native controls. Full and Lite Scout retain their existing workflows. Compatibility fallbacks replace browser-specific modal and selector dependencies. Live Chrome multi-selection, results and detail views passed; JavaScriptCore picker logic and six simulated viewport configurations passed local checks. Cross-engine Chromium, Firefox and WebKit regression tests are being added to the private repository; physical handset testing remains separate.
