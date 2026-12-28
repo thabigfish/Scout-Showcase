@@ -47,3 +47,6 @@ This repository is a public product showcase and development journal, not the ap
 ## Browser compatibility — 28 Dec 2026
 
 Scout now includes [Scout Basic](https://scout-opportunities-rh27.hoverufaropeace.chatgpt.site/basic/), a server-rendered search that works without JavaScript and uses native controls. Full and Lite Scout retain their existing workflows. Compatibility fallbacks replace browser-specific modal and selector dependencies. Live Chrome multi-selection, results and detail views passed; JavaScriptCore picker logic and six simulated viewport configurations passed local checks. Cross-engine Chromium, Firefox and WebKit regression tests are being added to the private repository; physical handset testing remains separate.
+
+
+**Verification:** All three real browser-engine jobs (Chromium, Firefox and WebKit) passed at 320, 375, 390, 768 and 1440 CSS pixels, including a native form search with JavaScript disabled. The full regression suite also passed; the tested changes were merged into the private main branch. The automated suite runs on subsequent pull requests and main-branch updates. These engine tests are not a guarantee for every physical device or historical browser version.
