@@ -4,6 +4,14 @@
 
 [Explore the live website](https://scout-opportunities-rh27.hoverufaropeace.chatgpt.site) · [Scout Lite for slow connections](https://scout-opportunities-rh27.hoverufaropeace.chatgpt.site/lite/) · [Creator's GitHub profile](https://github.com/thabigfish)
 
+## Compact search in Scout v38
+
+Start with **Opportunity type**, **Field of interest** and **Location**, in that order. The same order works in Scout Agent, Lite and Basic. Programme, education level and funding sit in one panel that opens by default and can be collapsed.
+
+With the panel open, the first result card moved up by 599 pixels in a 375-pixel-wide phone preview. The shorter heading and controls keep more of the screen available for opportunities while retaining 44-pixel tap targets.
+
+The custom address [scoutnow.online](https://scoutnow.online) is awaiting domain verification. Use the live website link above in the meantime.
+
 ## The problem
 
 Finding relevant opportunities often requires searching dozens of university, government, company and foundation websites. Scout brings discovery, eligibility checks and application planning into one interface.
