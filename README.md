@@ -15,8 +15,8 @@ Finding relevant opportunities often requires searching dozens of university, go
 - Find sports trials, athlete development, coaching, vocational training, trades, welding, household and garden work, general employment, creative arts, modelling, fashion and pageants. Education options include non-degree and vocational routes.
 - Screen every listing for warning signs such as recruitment fees, suspicious payment requests and premature requests for credentials. The standalone scam checker processes pasted text locally; no result guarantees legitimacy.
 - Open original opportunity listings and specific public social posts directly, including Instagram, Facebook, TikTok and indexed public WhatsApp channels where available. Scout Lite is a text-first option with reduced downloads and progressive search.
-- Explore multiple locations, funding options and opportunity types together. Use programme and field of interest as optional preferences, with keyword and additional-context search.
-- Refine by education level, year of study, age range, gender eligibility and custom deadlines. Include closed rounds to plan for a future application cycle.
+- Explore multiple locations, funding options and opportunity types together. Use programme and field of interest as optional preferences, with additional context available in Scout Agent.
+- Refine by education level and funding. Provider age, gender and study-year requirements stay on listings rather than narrowing searches. Earlier application rounds appear automatically for planning.
 - Review ranked opportunity cards, official source links and explanations of fit. Save leads and track application progress locally.
 - Use a responsive, accessible search layout with visible, collapsible filters, removable selections and adaptive option ordering.
 
@@ -80,3 +80,7 @@ Scout v34 replaces fixed university-first bursary discovery with a shared, geogr
 ## Durable discovery infrastructure — 28 Dec 2026
 
 Scout v35 introduces a persistent crawler frontier, shared worker leases, recursive cross-domain discovery, sitemap and RSS/Atom processing, retry and audit records, conditional revisits and an indexed source that uses existing Scout matching and safety checks. The external asynchronous worker validates DNS destinations, honours robots and rate limits, rejects unsafe/binary URLs and does not bypass authentication. Local fixtures reached 36 pages across 37 domains and recovered an abandoned lease; eight async workers improved simulated I/O throughput. These are controlled tests, not production coverage. The coordinator is deployed but background workers are intentionally inactive; the existing live search continues. No crawler schedules or paid services were activated.
+
+## Simplified search and automatic presentation — 28 Dec 2026
+
+Scout v36 removes age, gender, study-year, keyword and application-deadline controls from interactive search. Programme, education level and funding share one collapsible filter card. Upcoming deadlines are chronological, undated opportunities remain available, and closed rounds follow. Existing saved lists, application tracking, search semantics and safety screening remain. Scout v37 removes persistent Lite and Basic links from the normal homepage; a small bootstrap selects Lite for detected slow/data-saving connections and Basic for missing JavaScript or failed startup. Full mode can be explicitly selected; browser network signals vary. Ranking now uses bounded subject relevance, current preferences and geography, with the displayed coverage separate from deadline ordering. Local regression tests passed and initial compressed transfers were approximately 117.9 KB Full and 12.8 KB Lite. Continuous workers remain inactive.
