@@ -4,6 +4,12 @@
 
 [Explore the live website](https://scout-opportunities-rh27.hoverufaropeace.chatgpt.site) · [Scout Lite for slow connections](https://scout-opportunities-rh27.hoverufaropeace.chatgpt.site/lite/) · [Creator's GitHub profile](https://github.com/thabigfish)
 
+## Shorter filters in Scout v39
+
+The menus open with 12 opportunity types, 10 fields, 10 programmes, 8 education levels and 4 funding choices. Search for “student job” or “campus job” and select **Job** to see listings even when employers use different wording. Check the eligibility details on each listing.
+
+For a specialist role such as a garden worker, type the role in the opportunity type menu. You can still combine choices, enter a custom programme and search for cities or countries worldwide.
+
 ## Compact search in Scout v38
 
 Start with **Opportunity type**, **Field of interest** and **Location**, in that order. The same order works in Scout Agent, Lite and Basic. Programme, education level and funding sit in one panel that opens by default and can be collapsed.
