@@ -4,9 +4,13 @@
 
 [Explore Scout](https://scoutnow.online) · [Creator's GitHub profile](https://github.com/thabigfish)
 
-## Latest release — Scout v41 (29 Dec 2026)
+## Latest release — Scout v42 (29 Dec 2026)
 
-[scoutnow.online](https://scoutnow.online) is the canonical address. Scout preserves the previous search and results when returning from an opportunity, broadens research and travel grant discovery, and improves coverage of humanities, law and related disciplines without adding extra filters. Aggregate, privacy-aware usage statistics help improve discovery and usability; private search histories and individual identities are not published. The source remains private and the obsolete Netlify deployment files are being retired from GitHub.
+Scout now recognises more ways providers describe placements, grants and summer programmes. For example, an engineering student can find vacation training under Internship even when a provider calls it an experience programme. The directory has 112 entries, including closed rounds and provider directories. Check the source for current availability.
+
+## Scout v41 (29 Dec 2026)
+
+[scoutnow.online](https://scoutnow.online) is the canonical address. Scout preserves the previous search and results when returning from an opportunity, broadens research and travel grant discovery, and improves coverage of humanities, law and related disciplines without adding extra filters. Aggregate, privacy-aware usage statistics help improve discovery and usability; private search histories and individual identities are not published. The source remains private.
 
 ## Shorter filters in Scout v39
 
@@ -48,6 +52,7 @@ Automated regression checks cover ranking, filters and search behaviour. Browser
 
 | Date | Public update |
 | --- | --- |
+| 29 Dec 2026 | Scout v42 improves matching for academic, creative and vocational searches. Full and Lite use the same subject rules. The programme picker now includes Mechatronics Engineering, Graphic Design and Fashion Design. |
 | 27 Dec 2026 | Responsive filter redesign; optional academic preferences; context-sensitive ranking and local personalisation; improved results navigation. |
 | 26 Dec 2026 | Medical elective and clinical rotation discovery; flexible multi-select filters and clear-selection controls. |
 | 27 Dec 2026 | Public portfolio launched; application source remains private. |
