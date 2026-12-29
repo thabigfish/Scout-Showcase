@@ -2,7 +2,11 @@
 
 **Helping people discover opportunities that fit their goals, whatever their background or qualifications.**
 
-[Explore the live website](https://scout-opportunities-rh27.hoverufaropeace.chatgpt.site) · [Scout Lite for slow connections](https://scout-opportunities-rh27.hoverufaropeace.chatgpt.site/lite/) · [Creator's GitHub profile](https://github.com/thabigfish)
+[Explore Scout](https://scoutnow.online) · [Creator's GitHub profile](https://github.com/thabigfish)
+
+## Latest release — Scout v41 (29 Dec 2026)
+
+[scoutnow.online](https://scoutnow.online) is the canonical address. Scout preserves the previous search and results when returning from an opportunity, broadens research and travel grant discovery, and improves coverage of humanities, law and related disciplines without adding extra filters. Aggregate, privacy-aware usage statistics help improve discovery and usability; private search histories and individual identities are not published. The source remains private and the obsolete Netlify deployment files are being retired from GitHub.
 
 ## Shorter filters in Scout v39
 
@@ -16,7 +20,7 @@ Start with **Opportunity type**, **Field of interest** and **Location**, in that
 
 With the panel open, the first result card moved up by 599 pixels in a 375-pixel-wide phone preview. The shorter heading and controls keep more of the screen available for opportunities while retaining 44-pixel tap targets.
 
-The custom address [scoutnow.online](https://scoutnow.online) is awaiting domain verification. Use the live website link above in the meantime.
+The primary website is now [scoutnow.online](https://scoutnow.online).
 
 ## The problem
 
@@ -60,7 +64,7 @@ This repository is a public product showcase and development journal, not the ap
 
 ## Browser compatibility — 28 Dec 2026
 
-Scout now includes [Scout Basic](https://scout-opportunities-rh27.hoverufaropeace.chatgpt.site/basic/), a server-rendered search that works without JavaScript and uses native controls. Full and Lite Scout retain their existing workflows. Compatibility fallbacks replace browser-specific modal and selector dependencies. Live Chrome multi-selection, results and detail views passed; JavaScriptCore picker logic and six simulated viewport configurations passed local checks. Cross-engine Chromium, Firefox and WebKit regression tests are being added to the private repository; physical handset testing remains separate.
+Scout now includes [Scout Basic](https://scoutnow.online/basic/), a server-rendered search that works without JavaScript and uses native controls. Full and Lite Scout retain their existing workflows. Compatibility fallbacks replace browser-specific modal and selector dependencies. Live Chrome multi-selection, results and detail views passed; JavaScriptCore picker logic and six simulated viewport configurations passed local checks. Cross-engine Chromium, Firefox and WebKit regression tests are being added to the private repository; physical handset testing remains separate.
 
 
 **Verification:** All three real browser-engine jobs (Chromium, Firefox and WebKit) passed at 320, 375, 390, 768 and 1440 CSS pixels, including a native form search with JavaScript disabled. The full regression suite also passed; the tested changes were merged into the private main branch. The automated suite runs on subsequent pull requests and main-branch updates. These engine tests are not a guarantee for every physical device or historical browser version.
@@ -98,3 +102,7 @@ Scout v35 introduces a persistent crawler frontier, shared worker leases, recurs
 ## Simplified search and automatic presentation — 28 Dec 2026
 
 Scout v36 removes age, gender, study-year, keyword and application-deadline controls from interactive search. Programme, education level and funding share one collapsible filter card. Upcoming deadlines are chronological, undated opportunities remain available, and closed rounds follow. Existing saved lists, application tracking, search semantics and safety screening remain. Scout v37 removes persistent Lite and Basic links from the normal homepage; a small bootstrap selects Lite for detected slow/data-saving connections and Basic for missing JavaScript or failed startup. Full mode can be explicitly selected; browser network signals vary. Ranking now uses bounded subject relevance, current preferences and geography, with the displayed coverage separate from deadline ordering. Local regression tests passed and initial compressed transfers were approximately 117.9 KB Full and 12.8 KB Lite. Continuous workers remain inactive.
+
+## Primary domain, search continuity and usage analytics — 29 Dec 2026
+
+Scout v40–v41 establishes the custom domain as the primary entry point and preserves searches on return from external listings. Research and travel grants and humanities/law discovery receive dedicated coverage. Aggregate usage analytics record permitted interaction categories and respect browser privacy signals; no public analytics read endpoint is exposed. The source-of-truth repository removes obsolete Netlify deployment configuration, adapter and build script while retaining automated checks. The local build, search, analytics and crawler regression suite passed. Continuous crawler workers remain inactive.
